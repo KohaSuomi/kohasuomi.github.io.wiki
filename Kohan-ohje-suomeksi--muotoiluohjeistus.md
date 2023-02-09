@@ -33,6 +33,7 @@ Kuvat
 - kuvista piilotettava arkaluontoinen tieto kokonaan, kuten asiakkaan tiedot tai käyttäjätunnukset ja sellaiset tiedot, jotka on yhdistettävissä asiakkaaseen.
 - piilotus tehdään harmaalla neliskanttisella laatikolla
 - jos kuvassa on monia kohtia, joita selitetään, laita kuva ennen selityksiä. Muuten teksti ennen kuvaa.
+- pyri rajaamaan kuva sopivan pieneksi, koska isot kuvat menevät kolmipalstaisella sivulla todella pieneksi. Voit kuvaa kaapatessa muuttaa selainikkunan kokoa pienemmäksi, jolloin tiedot asettuvat selaimeen tiiviimmin.
 
 Kuvakoon säätö ja title/alt-teksti (saavutettavuus):
 /* <img src="/assets/files/docs/Tyokalut/uutisen_poisto.png" title="Uutiset-sivulta kuvakaappaus, jossa on ympyröitynä punaisella laatikolla Poista-nappula" alt="Uutiset-sivulta kuvakaappaus, jossa on ympyröitynä punaisella laatikolla Poista-nappula" style="width:90.0%" /> */
