@@ -1,50 +1,53 @@
-# Kohan ohje suomeksi -wikin muotoiluohjeistus
+## Yleisiä ohjeita
 
-Viitaus osioon/toimintoon/nappiin kursiivilla
+* Osioon/toimintoon/nappiin viitataan aina kursiivilla.
+  * Jos napissa on kuvakkeita (viivoja/plussia), niitä ei kirjoiteta tekstiin.
+* Boldauksella korostetaan tärkeää asiaa tai huomiota.
+* Ei käytetä hipsuja muuten kuin jos kirjoitetaan lainaus kuvassa olevasta tekstistä (pop-upeissa ja siihen rinnastettavissa olevissa huomautuksissa). Esim. “Asiakas on jo olemassa! Paina OK siirtyäksesi tietoihin.” 
+* Pyri käyttämään teksteissä aktiivimuotoja, mutta passiiviakin voi käyttää, jos se sopii asiayhteyteen paremmin.
+* Kuvaa toiminto aina suoraan wikiin, ei erilliseen pdf-tiedostoon, johon sitten linkki. Sivun voi tulostaa paperille tai pdf:ksi halutessaan. Tämä helpottaa tiedon löytämistä.
+* Jos esim. kuvassa on useita asioita, joista kerrotaan kuvan alla, laitetaan yksittäiset kuvaukset listana pallolla.
+* Jos tiedät, että toimintojen päälläolossa voi olla kimppakohtaisia eroja, vähintään huomauta, ettei se välttämättä ole kaikilla käytössä.
+  * Jos mahdollista, tee selitys kummastakin vaihtoehdosta (eli miten toimii, jos on päällä ja ei ole päällä).
 
-Boldauksella korostetaan tärkeää asiaa tai huomiota.
+## Kuvat
+* Käytetään kuvassa asioiden ympyröimiseen punaista laatikkoa. Ei ympyröidä kaikkea mahdollista mainittua vaan vain silloin, jos tarvitsee isommasta kuvasta hoksauttaa, missä päin kuvaa se toiminto on.
+* kuvista piilotettava arkaluontoinen tieto kokonaan, kuten asiakkaan tiedot tai käyttäjätunnukset ja sellaiset tiedot, jotka on yhdistettävissä asiakkaaseen.
+* piilotus tehdään harmaalla neliskanttisella laatikolla
+* jos kuvassa on monia kohtia, joita selitetään, laita kuva ennen selityksiä. Muuten teksti ennen kuvaa.
+* pyri rajaamaan kuva sopivan pieneksi, koska isot kuvat menevät kolmipalstaisella sivulla todella pieneksi. Voit kuvaa kaapatessa muuttaa selainikkunan kokoa pienemmäksi, jolloin tiedot asettuvat selaimeen tiiviimmin.
 
-Jos tiedät, että toimintojen päälläolossa voi olla kimppakohtaisia eroja, vähintään huomauta, ettei se välttämättä ole kaikilla käytössä. Jos mahdollista, tee selitys kummastakin vaihtoehdosta (eli miten toimii, jos on päällä ja ei ole päällä).
-Käytetään kuvassa asioiden ympyröimiseen punaista laatikkoa. Ei ympyröidä kaikkea mahdollista vaan vain, jos tarvitsee isommasta kuvasta hoksauttaa, missä päin kuvaa se toiminto on.
+### Kuvakoon säätö ja title/alt-teksti (saavutettavuus):
 
-Pyri käyttämään teksteissä aktiivimuotoja, mutta passiiviakin voi käyttää, jos se sopii asiayhteyteen paremmin.
+Alla esimerkki, miten kuvan kokoa voi säätää ja miten sille saa laitettua title/alt-tekstin.
 
-Kuvaa toiminto aina suoraan wikiin, ei erilliseen pdf-tiedostoon, johon sitten linkki. Sivun voi tulostaa paperille tai pdf:ksi halutessaan.
+`<img src="/assets/files/docs/Tyokalut/uutisen_poisto.png" title="Uutiset-sivulta kuvakaappaus, jossa on ympyröitynä punaisella laatikolla Poista-nappula" alt="Uutiset-sivulta kuvakaappaus, jossa on ympyröitynä punaisella laatikolla Poista-nappula" style="width:90.0%" />`
 
-Jos esim. kuvassa on useita asioita, joista kerrotaan kuvan alla, laitetaan yksittäiset kuvaukset listana pallolla.
+Alt-tekstiin voi kirjoittaa sellaisen tiedon, mitä ei tule esille jo sitä edeltävästä tai jälkeen tulevasta tekstistä.
 
-Jos napissa on kuvakkeita (viivoja/plussia), niitä ei kirjoiteta tekstiin.
-
-Ei käytetä hipsuja muuten kuin jos kirjoitetaan lainaus kuvassa olevasta tekstistä (pop-upeissa ja siihen rinnastettavissa olevissa huomautuksissa). Esim. “Asiakas on jo olemassa! Paina OK siirtyäksesi tietoihin.” 
+### Kuvankäsittelyohjelmia
 
 Ohjelmia, joilla saa tehtyä kuvakaappauksen ja punaisen laatikon:
 ScreenShotCaptor
 
 Ohjelmia, jotka vaatii kaveriksi kuvakaappausohjelman tai Firefoxin kuvakaappaus-toiminnon (hiiren oikean näppäimen takan):
-
 Irfanview
 Paint
 
-Otsikot
+## Otsikot
+* tee otsikkotasoja runsaasti, helpottaa tietojen löytämistä
+* laita numerointi aina kaikille otsikkotasoille
 
-- otsikkotasoja runsaasti, helpottaa tietojen löytämistä
-- laitetaan numerointi aina kaikille otsikkotasoille
 
-Kuvat
+## Huomautukselle laatikko
 
-- kuvista piilotettava arkaluontoinen tieto kokonaan, kuten asiakkaan tiedot tai käyttäjätunnukset ja sellaiset tiedot, jotka on yhdistettävissä asiakkaaseen.
-- piilotus tehdään harmaalla neliskanttisella laatikolla
-- jos kuvassa on monia kohtia, joita selitetään, laita kuva ennen selityksiä. Muuten teksti ennen kuvaa.
-- pyri rajaamaan kuva sopivan pieneksi, koska isot kuvat menevät kolmipalstaisella sivulla todella pieneksi. Voit kuvaa kaapatessa muuttaa selainikkunan kokoa pienemmäksi, jolloin tiedot asettuvat selaimeen tiiviimmin.
+Jos haluat jonkin huomautuksen tai vinkin värillisellä taustalla olevaan laatikkoon, lisää kappaleen loppuun {: .notice--warning}.
 
-Kuvakoon säätö ja title/alt-teksti (saavutettavuus):
-/* <img src="/assets/files/docs/Tyokalut/uutisen_poisto.png" title="Uutiset-sivulta kuvakaappaus, jossa on ympyröitynä punaisella laatikolla Poista-nappula" alt="Uutiset-sivulta kuvakaappaus, jossa on ympyröitynä punaisella laatikolla Poista-nappula" style="width:90.0%" /> */
+![kuva](https://user-images.githubusercontent.com/33121325/217807624-0285e649-ad6d-49db-86da-9c533bad0a06.png)
 
-alt-tekstiin voi kirjoittaa sellaisen tiedon, mitä ei tule esille jo sitä edeltävästä tai jälkeen tulevasta tekstistä.
+`**Huom!** Vanhentuneet uutiset poistuvat käyttäjien näkyviltä`
+`vanhentumispäivänä, mutta eivät poistu automaattisesti uutislistasta. Ne`
+`pitää halutessaan poistaa manuaalisesti.`
+`{: .notice--warning}`
 
-Huomautukselle laatikko
 
-**Huom!** Vanhentuneet uutiset poistuvat käyttäjien näkyviltä
-vanhentumispäivänä, mutta eivät poistu automaattisesti uutislistasta. Ne
-pitää halutessaan poistaa manuaalisesti.
-{: .notice--warning}
