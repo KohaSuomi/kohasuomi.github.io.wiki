@@ -7,6 +7,8 @@ Boldauksella korostetaan tärkeää asiaa tai huomiota.
 Jos tiedät, että toimintojen päälläolossa voi olla kimppakohtaisia eroja, vähintään huomauta, ettei se välttämättä ole kaikilla käytössä. Jos mahdollista, tee selitys kummastakin vaihtoehdosta (eli miten toimii, jos on päällä ja ei ole päällä).
 Käytetään kuvassa asioiden ympyröimiseen punaista laatikkoa. Ei ympyröidä kaikkea mahdollista vaan vain, jos tarvitsee isommasta kuvasta hoksauttaa, missä päin kuvaa se toiminto on.
 
+Pyri käyttämään teksteissä aktiivimuotoja, mutta passiiviakin voi käyttää, jos se sopii asiayhteyteen paremmin.
+
 Kuvaa toiminto aina suoraan wikiin, ei erilliseen pdf-tiedostoon, johon sitten linkki. Sivun voi tulostaa paperille tai pdf:ksi halutessaan.
 
 Jos esim. kuvassa on useita asioita, joista kerrotaan kuvan alla, laitetaan yksittäiset kuvaukset listana pallolla.
