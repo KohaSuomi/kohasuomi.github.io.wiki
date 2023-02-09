@@ -35,8 +35,7 @@ Ohjelmia, joilla saa tehtyä kuvakaappauksen ja punaisen laatikon:
 ScreenShotCaptor
 
 Ohjelmia, jotka vaativat kaveriksi kuvakaappausohjelman tai Firefoxin kuvakaappaus-toiminnon (hiiren oikean näppäimen takan):
-Irfanview
-Paint
+Irfanview, Paint
 
 ## Otsikot
 * Tee otsikkotasoja runsaasti, ne helpottaa tietojen löytämistä.
