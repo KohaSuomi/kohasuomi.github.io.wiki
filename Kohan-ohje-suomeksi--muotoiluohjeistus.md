@@ -1,3 +1,5 @@
+Tälle sivulle on kerätty ohjeita Kohan ohje suomeksi -wikin muotoiluun, jotta jokainen osio on eri tekijästä riippumatta mahdollisimman samanlainen, esim. asioihin/toimintoihin/nappuloihin viitataan aina samalla tavalla ja korostukset tehdään samalla tavalla. 
+
 ## Yleisiä ohjeita
 
 * Viittaa osioon/toimintoon/nappiin aina _kursiivilla_.
