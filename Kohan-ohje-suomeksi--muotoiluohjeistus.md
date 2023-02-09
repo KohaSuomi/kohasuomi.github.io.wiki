@@ -3,7 +3,7 @@ Tälle sivulle on kerätty ohjeita Kohan ohje suomeksi -wikin muotoiluun, jotta 
 ## Yleisiä ohjeita
 
 * Viittaa osioon/toimintoon/nappiin aina _kursiivilla_.
-  * Jos napissa on kuvakkeita (viivoja/plussia), älä kirjoita niitä tekstiin.
+  * Jos Kohan toimintonapissa on kuvakkeita (viivoja/plussia), älä kirjoita niitä tekstiin.
 * Korosta **boldauksella** tärkeää asiaa tai huomiota. Älä käytä liikaa, jotta boldaus ei menetä tarkoitustaan.
 * Älä käytä hipsuja (") muuten kuin jos kirjoitat lainauksen kuvassa olevasta tekstistä (pop-upeissa ja siihen rinnastettavissa olevissa huomautuksissa). Esim. “Asiakas on jo olemassa! Paina OK siirtyäksesi tietoihin.” 
 * Pyri käyttämään teksteissä aktiivimuotoja, mutta passiiviakin voi käyttää, jos se sopii asiayhteyteen paremmin.
