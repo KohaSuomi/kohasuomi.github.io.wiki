@@ -32,7 +32,7 @@ Alt-tekstiin voi kirjoittaa sellaisen tiedon, mitä ei tule esille jo sitä edel
 ### Kuvankäsittelyohjelmia
 
 Ohjelmia, joilla saa tehtyä kuvakaappauksen ja punaisen laatikon:
-ScreenShotCaptor
+Screenshot Captor
 
 Ohjelmia, jotka vaativat kaveriksi kuvakaappausohjelman tai Firefoxin kuvakaappaus-toiminnon (hiiren oikean näppäimen takana):
 Irfanview, Paint
