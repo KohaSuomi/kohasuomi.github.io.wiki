@@ -44,7 +44,7 @@ Irfanview, Paint
 
 ## Huomautukselle laatikko
 
-Jos haluat jonkin huomautuksen tai vinkin värillisellä taustalla olevaan laatikkoon, lisää kappaleen loppuun {: .notice--warning}.
+Jos haluat jonkin huomautuksen tai vinkin värillisellä taustalla olevaan laatikkoon, lisää kappaleen loppuun seuraavalle riville {: .notice--warning}.
 
 ![kuva](https://user-images.githubusercontent.com/33121325/217807624-0285e649-ad6d-49db-86da-9c533bad0a06.png)
 
