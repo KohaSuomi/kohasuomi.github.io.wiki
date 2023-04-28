@@ -48,7 +48,9 @@ Jos haluat jonkin huomautuksen tai vinkin värillisellä taustalla olevaan laati
 
 ![kuva](https://user-images.githubusercontent.com/33121325/217807624-0285e649-ad6d-49db-86da-9c533bad0a06.png)
 
-`**Huom!** Vanhentuneet uutiset poistuvat käyttäjien näkyviltä`
-`vanhentumispäivänä, mutta eivät poistu automaattisesti uutislistasta. Ne`
-`pitää halutessaan poistaa manuaalisesti.`
-`{: .notice--warning}`
+```
+**Huom!** Vanhentuneet uutiset poistuvat käyttäjien näkyviltä
+vanhentumispäivänä, mutta eivät poistu automaattisesti uutislistasta. Ne
+pitää halutessaan poistaa manuaalisesti.
+{: .notice--warning}
+```
