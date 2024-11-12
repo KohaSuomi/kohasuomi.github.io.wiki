@@ -10,7 +10,7 @@ Jokaisella ohjeen osiolla on oma md-päätteinen eli markdown-muotoinen tiedosto
 
 ![kuva](https://github.com/user-attachments/assets/b219a570-e8c1-43ce-921b-2f605724a1eb)
 
-Valitse sopiva tiedosto ja klikkaa se auki, jolloin näkyville tulee kyseisen sivun tiedot. Voit muokata tietoja klikkaamalla oikealla olevaa kynä-kuvaketta.
+Valitse sopiva tiedosto ja klikkaa se auki, jolloin näkyville tulee kyseisen sivun tiedot/esikatselu. Voit muokata tietoja klikkaamalla oikealla ylhäällä olevaa kynä-kuvaketta.
 
 ![kuva](https://github.com/user-attachments/assets/ff498d02-3fee-412e-98ba-70372c934eb6)
 
@@ -21,7 +21,7 @@ Kuvat viedään assets-kansioon (ohje jäljempänä) ja tekstissä niihin viitat
 
 ![kuva](https://github.com/user-attachments/assets/17f694f6-7ada-475f-900c-cd7d8fe60e17)
 
-Kun olet tehnyt tarvittavat muutokset, valitse oikealta ylhäältä _Commit changes..._ -nappi. Avautuu popup-ikkuna, jossa kirjoita ylempään _Commit message_ -kenttään lyhyt kuvaus tekemästäsi muutoksesta. Voit kirjoittaa myös ”Add an optional…” -kenttään halutessasi vähän pidemmästi, mitä muutoksia teit. Varmista, että valinta on _Commit directly to the master branch_ -kohdassa ja klikkaa sitten _Commit changes_ -nappia.
+Kun olet tehnyt tarvittavat muutokset, valitse oikealta ylhäältä _Commit changes..._ -nappi. Siitä avautuu popup-ikkuna, jossa kirjoita ylempään _Commit message_ -kenttään lyhyt kuvaus tekemästäsi muutoksesta. Voit kirjoittaa myös _Add an optional…_ -kenttään halutessasi vähän pidemmästi, mitä muutoksia teit. Varmista, että valinta on _Commit directly to the master branch_ -kohdassa ja klikkaa sitten _Commit changes_ -nappia.
 
 ![kuva](https://github.com/user-attachments/assets/53227f2d-4743-4eda-9ba5-610d2b21ca81)
 
@@ -31,11 +31,11 @@ Kun tiedosto tallennetaan, menee hetki, että muuttuneet tiedot tulevat näkyvii
 
 ## Kuvan lisääminen assets-kansioon
 
-Mene assets-kansioon ja siellä files -> docs -> soveltuva osa-alueen kansio ja valitse sitten oikealta ylhäältä ”Add file” -> Upload files.
+Mene assets-kansioon ja siellä files -> docs -> soveltuvan osa-alueen kansio ja valitse sitten oikealta ylhäältä ”Add file” -> Upload files.
 
 ![kuva](https://github.com/user-attachments/assets/a119adac-6f1e-4059-9f3b-4713a1a07b94)
 
-Avautuu sivu, jossa voit joko raahata haluamasi tiedostot tai avata tiedostojen valinnan _choose your files_ -kohdasta.
+Avautuu sivu, jossa voit joko raahata haluamasi tiedostot tiedostoalueelle tai avata tiedostojen valinnan _choose your files_ -kohdasta.
 
 ![kuva](https://github.com/user-attachments/assets/8eef56ab-05fb-4419-9dc0-36f77f187936)
 
