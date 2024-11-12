@@ -45,7 +45,7 @@ Palaat sen jälkeen tiedostonäkymään. Kun tiedosto tallennetaan, menee hetki,
 
 ## Olemassa olevan kuvan vaihtaminen
 
-Joskus on tarpeen vaihtaa olemassa oleva kuva toiseen. Se onnistuu helpoiten siten, että tee uusi kuva samalla nimellä kuin aikaisempi oli ja vie uusi samanniminen kuva GitHubiin [Kuvan lisääminen _assets-kansioon](https://github.com/KohaSuomi/kohasuomi.github.io/wiki/_new#_Kuvan_lis%C3%A4%C3%A4minen__assets-kansioon) -ohjeen mukaisesti. Vanha kuva korvautuu uudella ja tulee näkyviin ohjeisiin Jenkinsin pyörähdettyä.
+Joskus on tarpeen vaihtaa olemassa oleva kuva toiseen. Se onnistuu helpoiten siten, että tee uusi kuva samalla nimellä kuin aikaisempi oli ja vie uusi samanniminen kuva GitHubiin [Kuvan lisääminen assets-kansioon](https://github.com/KohaSuomi/kohasuomi.github.io/wiki/Kohan-ohje-suomeksi-%E2%80%90ohjeen-muokkaaminen#kuvan-lis%C3%A4%C3%A4minen-assets-kansioon) -ohjeen mukaisesti. Vanha kuva korvautuu uudella ja tulee näkyviin ohjeisiin Jenkinsin pyörähdettyä.
 
 Näin ei tarvitse tehdä muutoksia itse ohjetekstiin ja tiedostolinkkeihin.
 
